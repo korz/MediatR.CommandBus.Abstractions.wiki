@@ -1,4 +1,3 @@
-## Query Example
 ### Query
 ```csharp
 public class GetCustomerByIdQuery : IQuery<Customer>
@@ -28,7 +27,6 @@ public class GetCustomerByIdQueryHandler : IQueryHandler<GetCustomerByIdQuery, C
 ### Query Invocation
 ```csharp
 var query = new new GetCustomerByIdQuery { Id = 3 };
-```
-```csharp
+
 var customer = await Mediator.Send(query);
 ```
