@@ -1,5 +1,3 @@
-## Command Example
-
 ### Command
 ```csharp
 public class SetCustomerInactiveCommand : ICommand<Customer>
